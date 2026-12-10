@@ -138,7 +138,19 @@ Vengo del mundo del soporte y la mesa de ayuda: automatizar lo que otros veían 
 ## 🏅 Certificaciones
 
 - **Google AI Essentials** — Fundamentos de IA, Machine Learning e IA Generativa.
-- [Verificar certificado](https://coursera.org/verify/specialization/PSSA1HXF22SE)
+  [Verificar](https://coursera.org/verify/specialization/PSSA1HXF22SE)
+- **Microsoft Python Certification** — Programa Especializado en Python (6 cursos): fundamentos, análisis y visualización de datos, automatización y scripting, desarrollo web, desarrollo avanzado, desarrollo de proyectos.
+  [Verificar](https://coursera.org/verify/specialization/PSSA1HXF22SE)
+
+---
+
+## 🏷️ Insignias
+
+![Google AI Essentials](https://img.shields.io/badge/Google_AI_Essentials-4285F4?logo=google&logoColor=white)
+![Microsoft Python](https://img.shields.io/badge/Microsoft_Python-0078D4?logo=microsoft&logoColor=white)
+![Azure AZ-900](https://img.shields.io/badge/Azure_AZ--900-0089D6?logo=microsoftazure&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-FF6F00?logo=openai&logoColor=white)
+![Autonomous AI Agents](https://img.shields.io/badge/AI_Agents-8A2BE2?logo=langchain&logoColor=white)
 
 ---
 
