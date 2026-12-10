@@ -170,9 +170,3 @@ Vengo del mundo del soporte y la mesa de ayuda: automatizar lo que otros veían 
 - 📍 Bogotá, Colombia
 - 📞 +57 301 653 9723
 - 📧 acamicamacho@gmail.com
-
-<div align="center">
-
-*"El aprendizaje continuo es el combustible del crecimiento profesional."*
-
-</div>
