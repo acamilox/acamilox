@@ -66,12 +66,16 @@ Vengo del mundo del soporte y la mesa de ayuda: automatizar lo que otros veían 
 
 **🛠️ Ingeniero de Soporte y Desarrollo** — *Social Medical Data, Bogotá* | Dic 2024 – Jun 2026
 
+*Stack: FastAPI · PostgreSQL · SQL · Docker · Scrum · Git · Linux*
+
 - Desarrollé e implementé una plataforma web para la mesa de ayuda que automatizó el registro, seguimiento y cierre de incidencias, integrando tecnologías backend con base de datos **PostgreSQL**, procesando un promedio de **35 tickets diarios** con cerca del **92%** de resolución en primera línea.
 - Optimicé la trazabilidad y disponibilidad de la información de soporte, mediante la creación de consultas **SQL optimizadas** y la reestructuración del esquema de base de datos **PostgreSQL**, reduciendo los tiempos de consulta de históricos en cerca de un **30%**.
 - Lideré el proceso de gestión de incidencias, reduciendo los tiempos de respuesta en la gestión de incidentes en aproximadamente un **40%**, mediante el diseño e implementación de un nuevo modelo operativo de soporte TIC, optimizando los flujos de atención, priorización y escalamiento.
 - Aceleré la resolución de incidencias complejas y la entrega de mejoras al sistema, mediante la colaboración activa con equipos multidisciplinarios en sesiones de análisis técnico-funcional, aplicando metodologías ágiles (**Scrum**) con ciclos de entrega quincenales.
 
 **🏦 Practicante de Arquitectura TIC** — *Banco Agrario de Colombia, Bogotá* | May 2024 – Nov 2024
+
+*Stack: Azure · Docker · Linux · SQL · Monitoring · Arquitectura TIC*
 
 - Contribuí al incremento de la eficiencia de la infraestructura tecnológica de banca virtual en cerca de un **15%**, mediante el apoyo al diseño e implementación de arquitecturas TIC garantizando la disponibilidad, confiabilidad e integración de los servicios tecnológicos, evaluando componentes críticos y proponiendo mejoras en la distribución de cargas.
 - Identifiqué alrededor de **12 oportunidades de mejora** en escalabilidad y disponibilidad de la plataforma, mediante el análisis continuo de indicadores de infraestructura, métricas de rendimiento y patrones de uso, priorizando iniciativas que fortalecieron la continuidad del servicio.
@@ -100,8 +104,14 @@ Vengo del mundo del soporte y la mesa de ayuda: automatizar lo que otros veían 
       API para acortar URLs con códigos alfanuméricos únicos usando <code>secrets</code>, redirección 301 automática y estadísticas de visitas.
     </td>
     <td align="center" width="50%">
-      <em>Próximamente…</em><br><br>
-      Más proyectos en camino: automatización, IA y herramientas de productividad.
+      <strong>Task Queue Worker</strong><br>
+      <i>FastAPI · Redis · Celery · PostgreSQL · Docker</i><br><br>
+      Worker asíncrono para colas de tareas con reintentos, prioridad y métricas Prometheus.
+    </td>
+    <td align="center" width="50%">
+      <strong>Log Aggregator API</strong><br>
+      <i>FastAPI · Elasticsearch · Docker · Python</i><br><br>
+      Ingesta y consulta de logs estructurados con filtros dinámicos y dashboards.
     </td>
   </tr>
 </table>
