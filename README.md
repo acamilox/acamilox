@@ -129,15 +129,13 @@ Vengo del mundo del soporte y la mesa de ayuda: automatizar lo que otros veían 
 
 ---
 
-## 📚 Formación
+## 🎓 Educación
 
 - **Ingeniería de Sistemas** — Universidad Piloto de Colombia, Girardot | 2020 – 2024
-- **Programa Especializado en Python** — Microsoft (Coursera) · 6 cursos: fundamentos de Python, análisis y visualización de datos, automatización y scripting, desarrollo web, desarrollo avanzado y desarrollo de proyectos.
-- **Cursos adicionales (Udemy):** Fundamentos de Microsoft Azure | AZ-900 | Ingeniería de Prompts | Agentes IA autónomos.
 
 ---
 
-## 🎓 Certificaciones
+## 🏅 Certificaciones
 
 - **Google AI Essentials** — Fundamentos de IA, Machine Learning e IA Generativa.
 - [Verificar certificado](https://coursera.org/verify/specialization/PSSA1HXF22SE)
