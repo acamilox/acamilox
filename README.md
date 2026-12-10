@@ -137,20 +137,24 @@ Vengo del mundo del soporte y la mesa de ayuda: automatizar lo que otros veían 
 
 ## 🏅 Certificaciones
 
-- **Google AI Essentials** — Fundamentos de IA, Machine Learning e IA Generativa.
-  [Verificar](https://coursera.org/verify/specialization/PSSA1HXF22SE)
-- **Microsoft Python Certification** — Programa Especializado en Python (6 cursos): fundamentos, análisis y visualización de datos, automatización y scripting, desarrollo web, desarrollo avanzado, desarrollo de proyectos.
+- **Programa Especializado en Python** — Microsoft (Coursera)
+  Fundamentos de programación en Python, análisis y visualización de datos con Python, automatización y creación de scripts con Python, desarrollo web con Python, técnicas avanzadas de desarrollo en Python, desarrollo de proyectos en Python.
+  [Verificar](https://coursera.org/verify/professional-cert/5O5ZPOQUSEWU)
+
+- **Google AI Essentials** — Coursera
+  Fundamentos de inteligencia artificial, Machine Learning e IA Generativa.
   [Verificar](https://coursera.org/verify/specialization/PSSA1HXF22SE)
 
 ---
 
 ## 🏷️ Insignias
 
-![Google AI Essentials](https://img.shields.io/badge/Google_AI_Essentials-4285F4?logo=google&logoColor=white)
-![Microsoft Python](https://img.shields.io/badge/Microsoft_Python-0078D4?logo=microsoft&logoColor=white)
-![Azure AZ-900](https://img.shields.io/badge/Azure_AZ--900-0089D6?logo=microsoftazure&logoColor=white)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-FF6F00?logo=openai&logoColor=white)
-![Autonomous AI Agents](https://img.shields.io/badge/AI_Agents-8A2BE2?logo=langchain&logoColor=white)
+- **Claude Academy: Claude 101** — Fundamentos de Claude
+  [Verificar](https://academy.claude.com/verify/1b1d080ab827645faf7f81c1a0050ce1)
+- **Claude Academy: Claude Code 101** — Claude para desarrolladores
+  [Verificar](https://academy.claude.com/verify/7e68aa4f8cb5d9963316afed4c5f77c7)
+- **Claude Academy: Introduction to Claude Cowork** — Fundamentos de Claude Cowork
+  [Verificar](https://academy.claude.com/verify/deac7e0d88ac6ccf019037d08dfa6779)
 
 ---
 
