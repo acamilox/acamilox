@@ -84,37 +84,59 @@ Vengo del mundo del soporte y la mesa de ayuda: automatizar lo que otros veían 
 
 ## 📌 Proyectos Destacados
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://github.com/acamilox/Mis-Proyectos-Python/tree/main/Task-Manager-API"><strong>Task Manager API</strong></a><br>
-      <i>FastAPI · SQLAlchemy · SQLite · Pydantic · Uvicorn</i><br><br>
-      API RESTful de gestión de tareas con CRUD completo, modelos relacionales, patrón de capas, validación con Pydantic y documentación Swagger/OpenAPI.
-    </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/acamilox/Mis-Proyectos-Python/tree/main/API-de-Autenticacion-con-JWT"><strong>API de Autenticación con JWT</strong></a><br>
-      <i>FastAPI · PostgreSQL · JWT · bcrypt · Docker</i><br><br>
-      API de autenticación con registro, login, roles (user/admin), JWT con expiración configurable y despliegue con Docker Compose.
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://github.com/acamilox/Mis-Proyectos-Python/tree/main/URL-Shortener-API"><strong>URL Shortener API</strong></a><br>
-      <i>FastAPI · SQLite · SQLAlchemy · Pydantic</i><br><br>
-      API para acortar URLs con códigos alfanuméricos únicos usando <code>secrets</code>, redirección 301 automática y estadísticas de visitas.
-    </td>
-    <td align="center" width="50%">
-      <strong>Task Queue Worker</strong><br>
-      <i>FastAPI · Redis · Celery · PostgreSQL · Docker</i><br><br>
-      Worker asíncrono para colas de tareas con reintentos, prioridad y métricas Prometheus.
-    </td>
-    <td align="center" width="50%">
-      <strong>Log Aggregator API</strong><br>
-      <i>FastAPI · Elasticsearch · Docker · Python</i><br><br>
-      Ingesta y consulta de logs estructurados con filtros dinámicos y dashboards.
-    </td>
-  </tr>
-</table>
+### 🔧 Task Manager API
+[![Repo](https://img.shields.io/badge/GitHub-Task%20Manager%20API-181717?logo=github)](https://github.com/acamilox/Mis-Proyectos-Python/tree/main/Task-Manager-API)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?logo=sqlalchemy&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?logo=pydantic&logoColor=white)
+![Uvicorn](https://img.shields.io/badge/Uvicorn-000000?logo=uvicorn&logoColor=white)
+
+> API RESTful de gestión de tareas con CRUD completo, modelos relacionales, patrón de capas, validación con Pydantic y documentación Swagger/OpenAPI.
+
+---
+
+### 🔐 API de Autenticación con JWT
+[![Repo](https://img.shields.io/badge/GitHub-API%20Autenticación%20JWT-181717?logo=github)](https://github.com/acamilox/Mis-Proyectos-Python/tree/main/API-de-Autenticacion-con-JWT)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?logo=jsonwebtokens&logoColor=white)
+![bcrypt](https://img.shields.io/badge/bcrypt-4CAF50?logo=gnubash&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+
+> API de autenticación con registro, login, roles (user/admin), JWT con expiración configurable y despliegue con Docker Compose.
+
+---
+
+### 🔗 URL Shortener API
+[![Repo](https://img.shields.io/badge/GitHub-URL%20Shortener%20API-181717?logo=github)](https://github.com/acamilox/Mis-Proyectos-Python/tree/main/URL-Shortener-API)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?logo=sqlalchemy&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?logo=pydantic&logoColor=white)
+
+> API para acortar URLs con códigos alfanuméricos únicos usando `secrets`, redirección 301 automática y estadísticas de visitas.
+
+---
+
+### ⚙️ Task Queue Worker *(en desarrollo)*
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?logo=celery&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+
+> Worker asíncrono para colas de tareas con reintentos, prioridad y métricas Prometheus.
+
+---
+
+### 📊 Log Aggregator API *(en desarrollo)*
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?logo=elasticsearch&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+
+> Ingesta y consulta de logs estructurados con filtros dinámicos y dashboards.
 
 ---
 
