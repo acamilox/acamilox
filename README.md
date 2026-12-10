@@ -119,27 +119,6 @@ Vengo del mundo del soporte y la mesa de ayuda: automatizar lo que otros veían 
 
 ---
 
-### ⚙️ Task Queue Worker *(en desarrollo)*
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
-![Celery](https://img.shields.io/badge/Celery-37814A?logo=celery&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-
-> Worker asíncrono para colas de tareas con reintentos, prioridad y métricas Prometheus.
-
----
-
-### 📊 Log Aggregator API *(en desarrollo)*
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?logo=elasticsearch&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-
-> Ingesta y consulta de logs estructurados con filtros dinámicos y dashboards.
-
----
-
 ## 🏆 Logros Técnicos
 
 - Desarrollo de APIs REST con **FastAPI** documentadas con OpenAPI/Swagger.
