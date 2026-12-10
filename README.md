@@ -165,15 +165,6 @@ Vengo del mundo del soporte y la mesa de ayuda: automatizar lo que otros veían 
 
 ---
 
-## 💡 Intereses
-
-- 🤖 Automatización de procesos e IA
-- 🌐 Contribución Open Source
-- ☁️ Cloud Architecture y DevOps
-- 💪 Disciplina y crecimiento continuo
-
----
-
 ## 📫 Conectemos
 
 - 📍 Bogotá, Colombia
