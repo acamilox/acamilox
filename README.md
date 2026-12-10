@@ -82,7 +82,7 @@ Vengo del mundo del soporte y la mesa de ayuda: automatizar lo que otros veían 
 
 ---
 
-## 📌 Proyectos Destacados
+## 📌 Mis Proyectos
 
 ### 🔧 Task Manager API
 [![Repo](https://img.shields.io/badge/GitHub-Task%20Manager%20API-181717?logo=github)](https://github.com/acamilox/Mis-Proyectos-Python/tree/main/Task-Manager-API)
