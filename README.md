@@ -82,40 +82,13 @@ Vengo del mundo del soporte y la mesa de ayuda: automatizar lo que otros veían 
 
 ---
 
-## 📌 Mis Proyectos
+## 📌 Proyecto destacado
 
 ### 🔧 Task Manager API
-[![Repo](https://img.shields.io/badge/GitHub-Task%20Manager%20API-181717?logo=github)](https://github.com/acamilox/Mis-Proyectos-Python/tree/main/Task-Manager-API)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?logo=sqlalchemy&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?logo=pydantic&logoColor=white)
-![Uvicorn](https://img.shields.io/badge/Uvicorn-000000?logo=uvicorn&logoColor=white)
 
-> API RESTful de gestión de tareas con CRUD completo, modelos relacionales, patrón de capas, validación con Pydantic y documentación Swagger/OpenAPI.
+Desarrollé una API REST con FastAPI para crear, consultar, actualizar y eliminar tareas. Usé Pydantic para validar las respuestas y Psycopg2 para ejecutar consultas SQL parametrizadas. La API se ejecuta en Vercel y guarda las tareas en PostgreSQL en Neon.
 
----
-
-### 🔐 API de Autenticación con JWT
-[![Repo](https://img.shields.io/badge/GitHub-API%20Autenticación%20JWT-181717?logo=github)](https://github.com/acamilox/Mis-Proyectos-Python/tree/main/API-de-Autenticacion-con-JWT)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?logo=jsonwebtokens&logoColor=white)
-![bcrypt](https://img.shields.io/badge/bcrypt-4CAF50?logo=gnubash&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-
-> API de autenticación con registro, login, roles (user/admin), JWT con expiración configurable y despliegue con Docker Compose.
-
----
-
-### 🔗 URL Shortener API
-[![Repo](https://img.shields.io/badge/GitHub-URL%20Shortener%20API-181717?logo=github)](https://github.com/acamilox/Mis-Proyectos-Python/tree/main/URL-Shortener-API)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?logo=sqlalchemy&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?logo=pydantic&logoColor=white)
-
-> API para acortar URLs con códigos alfanuméricos únicos usando `secrets`, redirección 301 automática y estadísticas de visitas.
+**[Probar en Swagger UI](https://task-manager-api-iota-jet.vercel.app/docs)** · [Ver código en GitHub](https://github.com/acamilox/task-manager-api)
 
 ---
 
