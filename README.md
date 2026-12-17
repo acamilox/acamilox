@@ -66,7 +66,6 @@ Vengo del mundo del soporte y la mesa de ayuda: automatizar lo que otros veían 
 
 **🛠️ Ingeniero de Soporte y Desarrollo** — *Social Medical Data, Bogotá* | Dic 2024 – Jun 2026
 
-*Stack: FastAPI · PostgreSQL · SQL · Docker · Scrum · Git · Linux*
 
 - Desarrollé e implementé una plataforma web para la mesa de ayuda que automatizó el registro, seguimiento y cierre de incidencias, integrando tecnologías backend con base de datos **PostgreSQL**, procesando un promedio de **35 tickets diarios** con cerca del **92%** de resolución en primera línea.
 - Optimicé la trazabilidad y disponibilidad de la información de soporte, mediante la creación de consultas **SQL optimizadas** y la reestructuración del esquema de base de datos **PostgreSQL**, reduciendo los tiempos de consulta de históricos en cerca de un **30%**.
@@ -75,7 +74,6 @@ Vengo del mundo del soporte y la mesa de ayuda: automatizar lo que otros veían 
 
 **🏦 Practicante de Arquitectura TIC** — *Banco Agrario de Colombia, Bogotá* | May 2024 – Nov 2024
 
-*Stack: Azure · Docker · Linux · SQL · Monitoring · Arquitectura TIC*
 
 - Contribuí al incremento de la eficiencia de la infraestructura tecnológica de banca virtual en cerca de un **15%**, mediante el apoyo al diseño e implementación de arquitecturas TIC garantizando la disponibilidad, confiabilidad e integración de los servicios tecnológicos, evaluando componentes críticos y proponiendo mejoras en la distribución de cargas.
 - Identifiqué alrededor de **12 oportunidades de mejora** en escalabilidad y disponibilidad de la plataforma, mediante el análisis continuo de indicadores de infraestructura, métricas de rendimiento y patrones de uso, priorizando iniciativas que fortalecieron la continuidad del servicio.
